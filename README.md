@@ -79,7 +79,7 @@ motto:       "From MMUST to the World — Code, Create, Collaborate."
 
 | ⚡ **Live Telemetry** | 🔥 **Current / Best Streak** | 🏆 **GitHub Rating** | 📊 **Contributions & Repos** |
 | :---: | :---: | :---: | :---: |
-| 🟢 **Synced** (`2026-12-03 17:14 EAT`) | **2d 🔥** *(Best: 5d • Oct 13 - Oct 17)* | **Rank C (Top 92.9%)** *(MultiLang: S • Repos: A)* | **219 Contribs** *(215 Commits • 40 Public Repos)* |
+| 🟢 **Synced** (`2026-12-04 12:26 EAT`) | **1d 🔥** *(Best: 5d • Oct 13 - Oct 17)* | **Rank C (Top 92.7%)** *(MultiLang: S • Repos: A)* | **290 Contribs** *(286 Commits • 41 Public Repos)* |
 
 </div>
 <!--END_SECTION:realtime_status-->
@@ -212,15 +212,16 @@ motto:       "From MMUST to the World — Code, Create, Collaborate."
 
 <!--START_SECTION:waka-->
 ```text
-⚡ Live GitHub Codebase Telemetry (40 Public Repositories • 219 Contributions • Synced 2026-12-03 17:14 EAT)
+⚡ Live GitHub Codebase Telemetry (41 Public Repositories • 290 Contributions • Synced 2026-12-04 12:26 EAT)
 ────────────────────────────────────────────────────────────────────────────────────────────────────
-TypeScript         4 repos      ███████████████░░░░░░░░░░   60.87%
-JavaScript         8 repos      ███████░░░░░░░░░░░░░░░░░░   27.13%
-CSS                2 repos      ██░░░░░░░░░░░░░░░░░░░░░░░    7.45%
-HTML               5 repos      █░░░░░░░░░░░░░░░░░░░░░░░░    1.77%
-Python             2 repos      █░░░░░░░░░░░░░░░░░░░░░░░░    1.50%
-Jupyter Notebook   1 repo       █░░░░░░░░░░░░░░░░░░░░░░░░    1.22%
-Java               1 repo       █░░░░░░░░░░░░░░░░░░░░░░░░    0.06%
+TypeScript         4 repos      ███████████████░░░░░░░░░░   59.96%
+JavaScript         8 repos      ███████░░░░░░░░░░░░░░░░░░   26.72%
+CSS                2 repos      ██░░░░░░░░░░░░░░░░░░░░░░░    7.34%
+HTML               5 repos      █░░░░░░░░░░░░░░░░░░░░░░░░    1.74%
+Python             2 repos      █░░░░░░░░░░░░░░░░░░░░░░░░    1.57%
+Dart               1 repo       █░░░░░░░░░░░░░░░░░░░░░░░░    1.41%
+Jupyter Notebook   1 repo       █░░░░░░░░░░░░░░░░░░░░░░░░    1.20%
+Java               1 repo       █░░░░░░░░░░░░░░░░░░░░░░░░    0.05%
 ```
 <!--END_SECTION:waka-->
 
