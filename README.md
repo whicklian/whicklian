@@ -79,7 +79,7 @@ motto:       "From MMUST to the World — Code, Create, Collaborate."
 
 | ⚡ **Live Telemetry** | 🔥 **Current / Best Streak** | 🏆 **GitHub Rating** | 📊 **Contributions & Repos** |
 | :---: | :---: | :---: | :---: |
-| 🟢 **Synced** (`2026-12-06 02:40 EAT`) | **2d 🔥** *(Best: 5d • Oct 13 - Oct 17)* | **Rank C (Top 92.7%)** *(MultiLang: S • Repos: A)* | **307 Contribs** *(303 Commits • 41 Public Repos)* |
+| 🟢 **Synced** (`2026-12-06 08:04 EAT`) | **2d 🔥** *(Best: 5d • Oct 13 - Oct 17)* | **Rank C (Top 92.7%)** *(MultiLang: S • Repos: A)* | **307 Contribs** *(303 Commits • 41 Public Repos)* |
 
 </div>
 <!--END_SECTION:realtime_status-->
@@ -212,14 +212,14 @@ motto:       "From MMUST to the World — Code, Create, Collaborate."
 
 <!--START_SECTION:waka-->
 ```text
-⚡ Live GitHub Codebase Telemetry (41 Public Repositories • 307 Contributions • Synced 2026-12-06 02:40 EAT)
+⚡ Live GitHub Codebase Telemetry (41 Public Repositories • 307 Contributions • Synced 2026-12-06 08:04 EAT)
 ────────────────────────────────────────────────────────────────────────────────────────────────────
-TypeScript         4 repos      ███████████████░░░░░░░░░░   58.27%
-JavaScript         8 repos      ██████░░░░░░░░░░░░░░░░░░░   25.97%
-CSS                2 repos      ██░░░░░░░░░░░░░░░░░░░░░░░    7.14%
+TypeScript         4 repos      ███████████████░░░░░░░░░░   58.21%
+JavaScript         8 repos      ██████░░░░░░░░░░░░░░░░░░░   25.94%
+CSS                2 repos      ██░░░░░░░░░░░░░░░░░░░░░░░    7.13%
 Dart               1 repo       █░░░░░░░░░░░░░░░░░░░░░░░░    4.13%
 HTML               5 repos      █░░░░░░░░░░░░░░░░░░░░░░░░    1.69%
-Python             2 repos      █░░░░░░░░░░░░░░░░░░░░░░░░    1.58%
+Python             2 repos      █░░░░░░░░░░░░░░░░░░░░░░░░    1.69%
 Jupyter Notebook   1 repo       █░░░░░░░░░░░░░░░░░░░░░░░░    1.16%
 Java               1 repo       █░░░░░░░░░░░░░░░░░░░░░░░░    0.05%
 ```
